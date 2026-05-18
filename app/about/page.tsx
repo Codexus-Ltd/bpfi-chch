@@ -17,10 +17,10 @@ const team = [
   },
   {
     name: "Raul Cabanero",
-    role: "Passive Fire Installer",
+    role: "Passive Fire Inspection",
     image: "/raul.png",
     description:
-      "Raul Cabanero supports passive fire installation and remediation works, providing practical tested system installation experience and real-world site knowledge.",
+      "Raul Cabanero supports passive fire inspections, providing practical tested system installation experience and real-world site knowledge.",
   },
 ];
 

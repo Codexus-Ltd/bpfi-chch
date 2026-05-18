@@ -1,203 +1,345 @@
-import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Link from "next/link";
+
+export const metadata = {
+  title: "About Ben Bakker | BAKKER PFI LTD",
+  description:
+    "Learn more about Benjamin Bakker, Passive Fire Compliance Specialist and Managing Director of BAKKER PFI LTD supporting inspections, BWOF remediation workflows and compliance reporting throughout New Zealand.",
+};
+
+const credentials = [
+  {
+    title: "ASFP ANZ Council",
+    description:
+      "Founding council member supporting passive fire industry development across Australia and New Zealand.",
+  },
+  {
+    title: "FPANZ Experience",
+    description:
+      "Former FPANZ SIG Chair contributing to passive fire industry discussions and compliance workflows.",
+  },
+  {
+    title: "NZQA Passive Fire",
+    description:
+      "Contributed to review and development discussions surrounding NZQA passive fire learning and qualification pathways.",
+  },
+{
+  title: "Producer Statement Author",
+  description:
+    "Registered Auckland Council and Southern Building Control Group (SBCG) Producer Statement Author experienced with passive fire PS3 construction review documentation and compliance reporting workflows throughout New Zealand.",
+},
+  {
+    title: "AS1530.4 Knowledge",
+    description:
+      "Working knowledge of AS1530.4 fire-rated systems and passive fire testing principles used throughout New Zealand.",
+  },
+  {
+    title: "Compliance Reporting",
+    description:
+      "Focused on inspections, compartmentation reviews, BWOF remediation workflows and compliance reporting systems.",
+  },
+];
 
 export default function AboutBenBakkerPage() {
   return (
-    <main className="min-h-screen bg-[#f5f5f5] text-black">
+    <>
       <Navbar />
 
-      {/* HERO */}
-      <section className="bg-[#111111] text-white py-32">
-        <div className="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
-          <div>
-            <div className="inline-block bg-[#ff6e00]/20 text-[#ff9b4a] px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              About Ben Bakker
-            </div>
+      <main className="min-h-screen bg-black text-white">
+        {/* HERO */}
+        <section className="relative overflow-hidden border-b border-zinc-900 py-32">
+          {/* BACKGROUND */}
+          <div className="absolute inset-0">
+            <img
+              src="/christchurch.png"
+              alt="Ben Bakker New Zealand"
+              className="h-full w-full object-cover"
+            />
 
-            <h1 className="text-5xl md:text-7xl font-bold leading-tight tracking-tight">
-              Existing Building
-              <span className="text-[#ff6e00]">
-                {" "}
-                Passive Fire Specialist
-              </span>
-            </h1>
+            <div className="absolute inset-0 bg-black/65" />
 
-            <p className="mt-8 text-xl text-gray-300 leading-relaxed">
-              Ben Bakker is the Managing Director of BAKKER PFI LTD and
-              specialises in passive fire inspections, compliance reporting and
-              existing building passive fire systems.
-            </p>
-
-<div className="mt-10">
-  <div className="flex flex-wrap gap-4">
-    <div className="bg-white/5 border border-white/10 rounded-2xl px-5 py-4">
-      <p className="text-sm text-gray-400">Managing Director</p>
-      <p className="font-semibold mt-1">BAKKER PFI LTD</p>
-    </div>
-
-    <div className="bg-white/5 border border-white/10 rounded-2xl px-5 py-4">
-      <p className="text-sm text-gray-400">Industry Focus</p>
-      <p className="font-semibold mt-1">Existing Buildings</p>
-    </div>
-
-    <div className="bg-white/5 border border-white/10 rounded-2xl px-5 py-4">
-      <p className="text-sm text-gray-400">Specialisation</p>
-      <p className="font-semibold mt-1">Compliance Reporting</p>
-    </div>
-  </div>
-
-  <div className="mt-6">
-<a
-  href="https://www.linkedin.com/in/benjamin1975/"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="inline-flex items-center bg-[#ff6e00] hover:bg-[#e66300] transition-colors text-white rounded-2xl px-6 py-4 font-semibold"
->
-  View Ben Bakker on LinkedIn →
-</a>
-  </div>
-
-              <div className="bg-white/5 border border-white/10 rounded-2xl px-5 py-4">
-                <p className="text-sm text-gray-400">Industry Focus</p>
-                <p className="font-semibold mt-1">Existing Buildings</p>
-              </div>
-
-              <div className="bg-white/5 border border-white/10 rounded-2xl px-5 py-4">
-                <p className="text-sm text-gray-400">Specialisation</p>
-                <p className="font-semibold mt-1">Compliance Reporting</p>
-              </div>
-            </div>
+            <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/50 to-transparent" />
           </div>
 
-          {/* IMAGE */}
-          <div className="relative">
-            <div className="absolute inset-0 bg-[#ff6e00]/20 blur-3xl rounded-full" />
+          {/* CONTENT */}
+          <div className="relative z-10 mx-auto grid max-w-7xl gap-16 px-6 lg:grid-cols-[1.2fr_0.8fr]">
+            {/* LEFT */}
+            <div>
+              <p className="mb-4 text-sm uppercase tracking-[0.3em] text-orange-500">
+                About Ben Bakker
+              </p>
 
-            <div className="relative bg-white/5 border border-white/10 rounded-[32px] overflow-hidden backdrop-blur-sm">
-              <Image
+              <h1 className="text-5xl font-bold leading-tight md:text-7xl">
+                Benjamin Bakker
+              </h1>
+
+              <p className="mt-8 max-w-3xl text-xl leading-9 text-zinc-300">
+                Passive Fire Compliance Specialist focused on inspections,
+                compartmentation reviews,
+                BWOF remediation workflows and compliance reporting
+                throughout Christchurch and New Zealand.
+              </p>
+
+              <div className="mt-10">
+                <div className="flex flex-wrap gap-4">
+                  <div className="rounded-2xl border border-white/10 bg-white/5 px-6 py-5">
+                    <p className="text-sm text-zinc-500">
+                      Position
+                    </p>
+
+                    <p className="mt-2 text-lg font-semibold">
+                      Managing Director
+                    </p>
+                  </div>
+
+                  <div className="rounded-2xl border border-white/10 bg-white/5 px-6 py-5">
+                    <p className="text-sm text-zinc-500">
+                      Industry Focus
+                    </p>
+
+                    <p className="mt-2 text-lg font-semibold">
+                      Existing Buildings
+                    </p>
+                  </div>
+
+                  <div className="rounded-2xl border border-white/10 bg-white/5 px-6 py-5">
+                    <p className="text-sm text-zinc-500">
+                      Specialisation
+                    </p>
+
+                    <p className="mt-2 text-lg font-semibold">
+                      Compliance Reporting
+                    </p>
+                  </div>
+                </div>
+
+                <div className="mt-6">
+                  <a
+                    href="https://www.linkedin.com/in/benjamin1975/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center rounded-2xl bg-[#ff6e00] px-6 py-4 font-semibold text-white transition hover:bg-[#e66300]"
+                  >
+                    View Ben Bakker on LinkedIn →
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            {/* RIGHT */}
+            <div className="flex items-center justify-center">
+              <img
                 src="/ben-bakker.png"
-                alt="Ben Bakker"
-                width={700}
-                height={900}
-                className="w-full h-auto object-cover"
+                alt="Benjamin Bakker"
+                className="max-h-[720px] w-auto rounded-3xl border border-zinc-800 shadow-2xl"
               />
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* CONTENT */}
-      <section className="max-w-5xl mx-auto px-6 py-24">
-        <div className="space-y-10">
-          <div>
-            <div className="inline-block bg-[#ff6e00]/10 text-[#ff6e00] px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Experience
+        {/* INTRO */}
+        <section className="border-b border-zinc-900 py-24">
+          <div className="mx-auto grid max-w-7xl gap-16 px-6 lg:grid-cols-2">
+            <div>
+              <p className="mb-3 text-sm uppercase tracking-[0.3em] text-orange-500">
+                Passive Fire Industry
+              </p>
+
+              <h2 className="text-4xl font-bold leading-tight md:text-6xl">
+                Built From Real Industry Experience
+              </h2>
             </div>
 
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">
-              Practical Industry Knowledge
-            </h2>
-
-            <div className="mt-8 space-y-6 text-lg text-gray-700 leading-relaxed">
+            <div className="space-y-8 text-lg leading-8 text-zinc-400">
               <p>
-                Ben Bakker has extensive experience within the passive fire
-                industry, with a focus on existing building passive fire
-                systems, inspections, compliance reporting and rectification
-                workflows.
+                Benjamin Bakker has been involved in passive fire
+                installation,
+                inspections,
+                compartmentation reviews and compliance workflows
+                throughout commercial buildings across New Zealand.
               </p>
 
               <p>
-                His work includes commercial passive fire installations,
-                compliance documentation, fire register systems and inspection
-                reporting across a range of existing commercial buildings.
+                His work focuses on improving visibility of passive fire
+                systems through structured inspection and reporting workflows
+                supported by practical installation knowledge.
               </p>
 
               <p>
-                This practical experience provides real-world understanding of
-                passive fire defects, system failures and compliance challenges
-                commonly found within existing buildings.
+                Through BAKKER PFI LTD,
+                Benjamin supports building owners,
+                IQPs,
+                consultants and contractors with passive fire inspections,
+                compliance reporting and remediation workflows.
+              </p>
+
+              <p>
+                BAKKER PFI remains actively connected to passive fire
+                installation and defect remediation,
+                helping ensure inspection and reporting workflows remain
+                practical,
+                current and industry-focused.
               </p>
             </div>
           </div>
+        </section>
 
-          {/* QUALIFICATIONS */}
-          <div className="pt-16">
-            <div className="inline-block bg-[#ff6e00]/10 text-[#ff6e00] px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Qualifications & Industry Involvement
+        {/* CREDENTIALS */}
+        <section className="border-b border-zinc-900 bg-zinc-950 py-24">
+          <div className="mx-auto max-w-7xl px-6">
+            <div className="mb-16">
+              <p className="mb-3 text-sm uppercase tracking-[0.3em] text-orange-500">
+                Industry Background
+              </p>
+
+              <h2 className="text-4xl font-bold leading-tight md:text-6xl">
+                Experience & Industry Involvement
+              </h2>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-6">
-              {[
-                "Managing Director — BAKKER PFI LTD",
-                "Passive Fire Engineering Consultant",
-                "Level 3 Passive Fire Protection Certified",
-                "PS3 Auckland Council Author",
-                "Former FPANZ Passive Fire Special Interest Group Chair",
-                "Current ASFP ANZ Council Member",
-                "Existing Building Passive Fire Specialist",
-                "Developer of Codexus Compliance Systems",
-              ].map((item, index) => (
+            <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+              {credentials.map((credential) => (
                 <div
-                  key={index}
-                  className="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm"
+                  key={credential.title}
+                  className="rounded-3xl border border-zinc-800 bg-black p-8"
                 >
-                  <div className="w-4 h-4 rounded-full bg-[#ff6e00] mb-5" />
+                  <h3 className="text-2xl font-bold">
+                    {credential.title}
+                  </h3>
 
-                  <p className="text-lg font-semibold leading-relaxed">
-                    {item}
+                  <p className="mt-6 leading-8 text-zinc-400">
+                    {credential.description}
                   </p>
                 </div>
               ))}
             </div>
           </div>
+        </section>
 
-          {/* INDUSTRY */}
-          <div className="pt-16">
-            <div className="inline-block bg-[#ff6e00]/10 text-[#ff6e00] px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Industry Focus
+        {/* AS1530.4 */}
+        <section className="border-b border-zinc-900 py-24">
+          <div className="mx-auto grid max-w-7xl gap-16 px-6 lg:grid-cols-2">
+            <div>
+              <p className="mb-3 text-sm uppercase tracking-[0.3em] text-orange-500">
+                Fire-Rated Systems Knowledge
+              </p>
+
+              <h2 className="text-4xl font-bold leading-tight md:text-6xl">
+                Understanding
+                <br />
+                AS1530.4 Systems
+              </h2>
             </div>
 
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">
-              Industry Leadership, Compliance Systems & Existing Buildings
-            </h2>
-
-            <div className="mt-8 space-y-6 text-lg text-gray-700 leading-relaxed">
+            <div className="space-y-8 text-lg leading-8 text-zinc-400">
               <p>
-                Ben has been actively involved in the passive fire industry
-                through technical discussion, industry working groups and
-                association-level participation.
+                Benjamin has developed practical knowledge of passive fire systems
+                used throughout New Zealand and Australia.
               </p>
 
               <p>
-                His experience includes serving as Chair of the FPANZ Passive
-                Fire Special Interest Group and currently serving as a member
-                of the ASFP ANZ Council.
+                This includes systems tested to AS1530.4,
+                the primary Australian Standard used to assess the fire resistance
+                of walls,
+                floors,
+                doors and service penetrations.
               </p>
 
               <p>
-                Ben’s focus is on improving passive fire compliance workflows
-                for existing buildings through inspection systems, reporting
-                structures, digital fire registers and lifecycle management.
+                Understanding how these systems are tested and installed assists
+                with inspections,
+                compartmentation reviews and compliance reporting workflows
+                throughout existing buildings.
               </p>
 
               <p>
-                This includes the ongoing development of Codexus Compliance
-                Systems, designed to support inspection reporting, passive fire
-                registers and compliance tracking workflows.
-              </p>
-
-              <p>
-                The objective is to provide building owners and facility
-                managers with clear pathways toward passive fire compliance
-                through practical reporting and structured workflow management.
+                He also maintains awareness of international passive fire testing
+                standards including BS 476 and EN 1366 systems commonly referenced
+                throughout global passive fire markets.
               </p>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+
+        {/* CODEXUS */}
+        <section className="border-b border-zinc-900 bg-zinc-950 py-28">
+          <div className="mx-auto grid max-w-7xl gap-20 px-6 lg:grid-cols-2">
+            <div>
+              <img
+                src="/Codexus_Logo.png"
+                alt="Codexus Compliance Systems"
+                className="h-100 w-auto"
+              />
+            </div>
+
+            <div className="space-y-8 text-lg leading-8 text-zinc-400">
+              <p>
+                Benjamin is leading the development of Codexus,
+                a digital passive fire compliance platform focused on inspections,
+                fire registers,
+                defect management,
+                reporting systems and compliance workflows.
+              </p>
+
+              <p>
+                Codexus is designed to improve visibility of passive fire systems
+                throughout existing buildings while supporting long-term compliance
+                management and remediation workflows.
+              </p>
+
+              <div className="pt-4">
+                <Link
+                  href="/codexus"
+                  className="inline-flex rounded-full bg-orange-500 px-8 py-4 font-semibold text-black transition hover:bg-orange-400"
+                >
+                  Explore Codexus
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CONTACT */}
+        <section className="py-32">
+          <div className="mx-auto max-w-5xl px-6 text-center">
+            <p className="mb-4 text-sm uppercase tracking-[0.3em] text-orange-500">
+              Contact
+            </p>
+
+            <h2 className="text-4xl font-bold leading-tight md:text-6xl">
+              Speak With BAKKER PFI LTD
+            </h2>
+
+            <p className="mx-auto mt-8 max-w-3xl text-lg leading-8 text-zinc-400">
+              Contact BAKKER PFI LTD to discuss passive fire inspections,
+              compartmentation surveys,
+              BWOF remediation workflows and compliance reporting support
+              throughout Christchurch and New Zealand.
+            </p>
+
+            <div className="mt-12 flex flex-wrap justify-center gap-4">
+              <Link
+                href="/contact"
+                className="rounded-full bg-orange-500 px-8 py-4 font-semibold text-black transition hover:bg-orange-400"
+              >
+                Contact BAKKER PFI LTD
+              </Link>
+
+              <a
+                href="https://www.linkedin.com/in/benjamin1975/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-zinc-700 px-8 py-4 font-semibold transition hover:border-orange-500 hover:text-orange-500"
+              >
+                LinkedIn Profile
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
 
       <Footer />
-    </main>
+    </>
   );
 }
