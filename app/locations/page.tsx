@@ -8,14 +8,14 @@ const regions = [
 
       {
     title: "Auckland Headquarters",
-    href: "/",
+    href: "https://bakkerpfi.com",
     image: "/auckland.png",
     description:
       "Passive fire installation, inspections, fire stopping and technical compliance support across Auckland and New Zealand commercial projects.",
   },
   {
     title: "Christchurch",
-    href: "/locations/christchurch",
+    href: "https://www.bakkerpfi.co.nz",
     image: "/christchurch.png",
     description:
       "Focused on BWOF inspections, passive fire compliance reviews, defect identification and existing building compliance workflows.",
@@ -23,7 +23,7 @@ const regions = [
 
   {
     title: "Sydney",
-    href: "/locations/sydney",
+    href: "https://bakker-aus.vercel.app",
     image: "/sydney.png",
     description:
       "AFSS passive fire inspections, compartmentation surveys and compliance reporting support throughout Sydney and NSW.",
@@ -31,7 +31,7 @@ const regions = [
 
   {
     title: "Singapore",
-    href: "/locations/singapore",
+    href: "https://bakkerpfi.sg",
     image: "/singapore.png",
     description:
       "Passive fire inspection support, compliance gap analysis and digital workflow systems aligned with Singapore fire code requirements.",
