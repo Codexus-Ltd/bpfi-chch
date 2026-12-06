@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   },
 
   title: {
-    default: "Passive Fire Inspection Christchurch | BAKKER PFI LTD",
+    default: "South Island Passive Fire Compliance | BAKKER PFI LTD",
     template: "%s | BAKKER PFI LTD",
   },
 
   description:
-    "Passive fire inspections, BWOF remedial surveys, compartmentation reviews and compliance reporting across Christchurch and Canterbury.",
+    "Passive fire inspections, BWOF remedial surveys, compartmentation reviews and compliance reporting in Christchurch and Canterbury, with wider South Island enquiries welcome by arrangement.",
 
   keywords: [
     "Passive Fire Christchurch",
@@ -46,10 +46,10 @@ export const metadata: Metadata = {
 
     url: "https://bakkerpfi.co.nz",
 
-    title: "Passive Fire Inspection Christchurch | BAKKER PFI LTD",
+    title: "South Island Passive Fire Compliance | BAKKER PFI LTD",
 
     description:
-      "Passive fire inspections, BWOF remedial surveys and compartmentation reviews across Christchurch and Canterbury.",
+      "Passive fire inspections, BWOF remedial surveys and compartmentation reviews in Christchurch and Canterbury, with wider South Island enquiries welcome by arrangement.",
 
     siteName: "BAKKER PFI LTD",
 
@@ -66,10 +66,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Passive Fire Inspection Christchurch | BAKKER PFI LTD",
+    title: "South Island Passive Fire Compliance | BAKKER PFI LTD",
 
     description:
-      "Passive fire inspections, BWOF remedial surveys and compliance reporting across Christchurch and Canterbury.",
+      "Passive fire inspections, BWOF remedial surveys and compliance reporting in Christchurch and Canterbury, with wider South Island enquiries welcome by arrangement.",
 
     images: ["/og-image.png"],
   },
