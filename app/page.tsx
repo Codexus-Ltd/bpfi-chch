@@ -27,7 +27,7 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-7xl px-6 py-32 md:py-44">
 
           <p className="mb-6 text-sm uppercase tracking-[0.4em] text-orange-500">
-            Christchurch Passive Fire Compliance Specialists
+            BAKKER PFI — South Island
           </p>
 
           <h1 className="max-w-6xl text-5xl font-bold leading-tight md:text-7xl">
@@ -37,12 +37,7 @@ export default function HomePage() {
           </h1>
 
           <p className="mt-10 max-w-3xl text-xl leading-10 text-zinc-300">
-            Supporting building owners,
-            IQPs,
-            facility managers and contractors
-            across Christchurch and Canterbury with passive fire inspections,
-            compartmentation surveys,
-            compliance reporting and BWOF remedial support.
+            Supporting building owners, IQPs, facility managers and contractors in Christchurch and Canterbury, with enquiries welcomed from across the South Island for passive fire inspections, compartmentation surveys, compliance reporting and BWOF remedial support.
           </p>
 
           {/* BUTTONS */}
@@ -80,7 +75,7 @@ export default function HomePage() {
             </p>
 
             <h2 className="text-4xl font-bold leading-tight md:text-6xl">
-              Christchurch Passive Fire Compliance Services
+              South Island Passive Fire Compliance Services
             </h2>
 
           </div>
@@ -175,7 +170,7 @@ export default function HomePage() {
             <p>
               BAKKER PFI LTD provides structured inspection and reporting workflows
               to help identify,
-              document and manage these compliance issues throughout Christchurch and Canterbury.
+              document and manage these compliance issues in Christchurch and Canterbury, with South Island enquiries considered by arrangement.
             </p>
 
           </div>
@@ -295,7 +290,7 @@ export default function HomePage() {
                   Benjamin is focused on supporting building owners,
                   IQPs,
                   consultants and contractors with passive fire inspection,
-                  compartmentation surveys and compliance reporting throughout Christchurch and Canterbury.
+                  compartmentation surveys and compliance reporting in Christchurch and Canterbury, with wider South Island work discussed by arrangement.
                 </p>
 
               </div>
@@ -372,13 +367,27 @@ export default function HomePage() {
 
       </section>
 
+      {/* REGIONAL LINKS — each business retains its own identity */}
+      <section className="border-b border-zinc-900 bg-zinc-950 py-16">
+        <div className="mx-auto max-w-7xl px-6">
+          <p className="text-sm uppercase tracking-[0.3em] text-orange-500">Connected specialist businesses</p>
+          <h2 className="mt-4 text-3xl font-bold">Installation • Compliance • Technology</h2>
+          <p className="mt-4 max-w-3xl leading-8 text-zinc-400">BAKKER PFI provides specialist compliance, inspection and technical consulting services. We also work alongside FireTree for passive fire installation and remediation, and CODEXUS for digital compliance systems.</p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+            <a href="https://firetree.co.nz" className="rounded-2xl border border-zinc-800 p-6 hover:border-orange-500"><strong className="block text-xl">FireTree</strong><span className="mt-2 block text-zinc-400">Installation &amp; remediation</span></a>
+            <a href="https://bakkerpfi.com" className="rounded-2xl border border-zinc-800 p-6 hover:border-orange-500"><strong className="block text-xl">BAKKER PFI</strong><span className="mt-2 block text-zinc-400">Main website • Auckland</span></a>
+            <a href="https://codexus.co.nz" className="rounded-2xl border border-zinc-800 p-6 hover:border-orange-500"><strong className="block text-xl">CODEXUS</strong><span className="mt-2 block text-zinc-400">Compliance technology</span></a>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="py-32">
 
         <div className="mx-auto max-w-5xl px-6 text-center">
 
           <p className="mb-4 text-sm uppercase tracking-[0.3em] text-orange-500">
-            Christchurch & Canterbury
+            Christchurch • Canterbury • South Island
           </p>
 
           <h2 className="text-4xl font-bold leading-tight md:text-6xl">
