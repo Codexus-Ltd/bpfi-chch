@@ -25,7 +25,7 @@ export default function Navbar() {
             </div>
 
             <div className="text-xs uppercase tracking-[0.25em] text-orange-500">
-              Christchurch Passive Fire Compliance
+              South Island Passive Fire Compliance
             </div>
           </div>
         </Link>
