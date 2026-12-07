@@ -381,45 +381,11 @@ export default function HomePage() {
             independent compliance inspections and practical digital systems.
           </p>
 
-          {/* FireTree is the lead identity in the shared-business section, not the site header. */}
-          <a
-            href="https://firetree.co.nz"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group mx-auto mt-10 block max-w-5xl rounded-3xl border border-orange-500/50 bg-white px-6 py-10 text-center shadow-[0_15px_60px_rgba(0,0,0,0.24)] transition hover:border-orange-400 hover:shadow-[0_16px_65px_rgba(249,115,22,0.13)] sm:px-12"
-            aria-label="Visit FireTree — passive fire installation and remediation"
-          >
-            <div className="mx-auto flex max-w-2xl flex-wrap items-center justify-center gap-4">
-              <svg viewBox="0 0 112 160" className="h-28 w-20 shrink-0" aria-label="FireTree flame" role="img">
-                <path d="M53 4 C81 43 26 72 25 112 C24 134 37 145 47 147 C-1 140 -3 100 17 67 C37 36 45 23 53 4 Z" fill="#080808"/>
-                <path d="M88 52 C105 79 81 97 67 114 C58 125 55 141 60 151 C37 131 49 111 65 94 C81 77 88 68 88 52 Z" fill="#080808"/>
-                <path d="M106 104 C117 127 89 136 84 153 C70 137 83 121 106 104 Z" fill="#080808"/>
-                <path d="M29 127 H78" stroke="#ff7900" strokeWidth="8" strokeLinecap="round"/>
-                <path d="M28 145 H78" stroke="#246a2c" strokeWidth="8" strokeLinecap="round"/>
-              </svg>
-              <div className="text-left">
-                <div className="text-4xl font-black uppercase leading-none tracking-tight text-black sm:text-6xl">FireTree</div>
-                <div className="mt-1 text-xl font-black uppercase tracking-tight text-black sm:text-3xl">Installations</div>
-                <div className="mt-3 h-1.5 w-full bg-black"/>
-              </div>
-            </div>
-            <p className="mt-7 text-sm font-semibold uppercase tracking-[0.2em] text-zinc-700">Installation &amp; Remediation</p>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-zinc-600">
-              Passive fire installation, repair and remediation services, supported by practical technical expertise.
-            </p>
-            <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-orange-700 group-hover:text-orange-600">
-              Visit FireTree <span aria-hidden="true">↗</span>
-            </span>
-          </a>
-
-          <div className="mx-auto mt-5 grid max-w-5xl gap-5 md:grid-cols-2">
-            <a
-              href="https://bakkerpfi.com"
-              target="_blank"
-              rel="noopener noreferrer"
+          {/* Smaller specialist identities above the featured installation partner */}
+          <div className="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-2">
+            <a href="https://bakkerpfi.com" target="_blank" rel="noopener noreferrer"
               className="group flex flex-col items-center rounded-2xl border border-zinc-800 bg-black px-6 py-8 text-center transition hover:border-orange-500/80"
-              aria-label="Visit BAKKER PFI main website"
-            >
+              aria-label="Visit BAKKER PFI main website">
               <div className="flex min-h-20 items-center justify-center">
                 <img src="/logo.png" alt="BAKKER PFI logo" className="h-20 max-w-full object-contain"/>
               </div>
@@ -427,13 +393,9 @@ export default function HomePage() {
               <p className="mt-2 text-sm leading-6 text-zinc-400">Compliance, Inspections &amp; Technical Consultancy</p>
               <span className="mt-5 text-sm font-semibold text-orange-500 group-hover:text-orange-400">Main website ↗</span>
             </a>
-            <a
-              href="https://codexus.co.nz"
-              target="_blank"
-              rel="noopener noreferrer"
+            <a href="https://codexus.co.nz" target="_blank" rel="noopener noreferrer"
               className="group flex flex-col items-center rounded-2xl border border-zinc-800 bg-black px-6 py-8 text-center transition hover:border-orange-500/80"
-              aria-label="Visit CODEXUS digital compliance systems"
-            >
+              aria-label="Visit CODEXUS digital compliance systems">
               <div className="flex min-h-20 items-center justify-center gap-3">
                 <svg aria-label="CODEXUS icon" role="img" width="66" height="66" viewBox="0 0 66 66" className="shrink-0">
                   <rect x="3" y="3" width="60" height="60" rx="12" fill="#0d1016" stroke="#e43c31" strokeWidth="2"/>
@@ -450,6 +412,19 @@ export default function HomePage() {
               <span className="mt-5 text-sm font-semibold text-orange-500 group-hover:text-orange-400">Explore CODEXUS ↗</span>
             </a>
           </div>
+
+          {/* Original FireTree logo, featured below the two specialist brands */}
+          <a href="https://firetree.co.nz" target="_blank" rel="noopener noreferrer"
+            className="group mx-auto mt-5 block max-w-5xl rounded-3xl border border-orange-500/50 bg-white px-6 py-10 text-center shadow-[0_15px_60px_rgba(0,0,0,0.24)] transition hover:border-orange-400 hover:shadow-[0_16px_65px_rgba(249,115,22,0.13)] sm:px-12"
+            aria-label="Visit FireTree — passive fire installation and remediation">
+            <img src="data:image/png;base64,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" alt="FireTree Installations original logo"
+              className="mx-auto h-auto w-full max-w-[520px] object-contain" />
+            <p className="mt-7 text-sm font-semibold uppercase tracking-[0.2em] text-zinc-700">Installation &amp; Remediation</p>
+            <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-zinc-600">
+              Passive fire installation, repair and remediation services supported by practical technical expertise.
+            </p>
+            <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-orange-700 group-hover:text-orange-600">Visit FireTree ↗</span>
+          </a>
         </div>
       </section>
 
